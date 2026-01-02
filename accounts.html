@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RiverBank | Accounts</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%231d4ed8' d='M10 44V26l22-12 22 12v18H10z'/%3E%3Cpath fill='%2393c5fd' d='M10 44h44v8H10z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M10 44V26l22-12 22 12v18H10z"/>
+            <path fill="currentColor" opacity=".25" d="M10 44h44v8H10z"/>
+          </svg>
+        </span>
+        <span class="brand-name">RiverBank</span>
+      </a>
+
+      <nav class="nav">
+        <a class="is-current" href="./accounts.html">Checking</a>
+        <a href="./accounts.html#savings">Savings</a>
+        <a href="./cards.html">Credit Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a href="./help.html">Help</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><span class="icon">☀</span></button>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="./accounts.html">Checking</a>
+        <a href="./accounts.html#savings">Savings</a>
+        <a href="./cards.html">Credit Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a href="./help.html">Help</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1 class="page-title">Accounts</h1>
+        <p class="sub">Compare checking and savings options.</p>
+      </div>
+
+      <div class="grid-3" id="checking">
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-blue">Checking</span><span class="tiny muted">Best for everyday</span>
+          </div>
+          <h3>River Essential Checking</h3>
+          <p>Simple checking with digital tools and alerts.</p>
+          <ul class="bullets">
+            <li>No-nonsense account</li>
+            <li>Instant spend notifications</li>
+            <li>Bill pay + transfers</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-checking">Open this account</button>
+        </article>
+
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-blue">Checking</span><span class="tiny muted">Most popular</span>
+          </div>
+          <h3>River Plus Checking</h3>
+          <p>Extra perks and stronger budgeting tools.</p>
+          <ul class="bullets">
+            <li>Overdraft insights (demo)</li>
+            <li>Card lock/unlock</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-plus">Open this account</button>
+        </article>
+
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-blue">Checking</span><span class="tiny muted">Students</span>
+          </div>
+          <h3>River Student Checking</h3>
+          <p>Designed for students who want clarity.</p>
+          <ul class="bullets">
+            <li>Spending categories</li>
+            <li>Budget reminders</li>
+            <li>Digital wallet ready</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-student">Open this account</button>
+        </article>
+      </div>
+
+      <div class="section-head" style="margin-top:18px" id="savings">
+        <h2>Savings</h2>
+        <p class="sub">Grow your savings with goals and automation.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-purple">Savings</span><span class="tiny muted">Start here</span>
+          </div>
+          <h3>River Savings</h3>
+          <p>Set goals and save automatically.</p>
+          <ul class="bullets">
+            <li>Goal buckets</li>
+            <li>Auto transfers</li>
+            <li>Progress view</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-savings">Open savings</button>
+        </article>
+
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-purple">Savings</span><span class="tiny muted">Higher goals</span>
+          </div>
+          <h3>River High-Yield (Demo)</h3>
+          <p>For people focused on saving faster.</p>
+          <ul class="bullets">
+            <li>Rate estimator</li>
+            <li>Auto-boost deposits</li>
+            <li>Goal insights</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-hy">Open high-yield</button>
+        </article>
+
+        <article class="product card">
+          <div class="product-top">
+            <span class="tag tag-purple">CD</span><span class="tiny muted">Fixed term</span>
+          </div>
+          <h3>River Certificates (Demo)</h3>
+          <p>Lock in a term and plan ahead.</p>
+          <ul class="bullets">
+            <li>Choose a term</li>
+            <li>Predictable returns</li>
+            <li>Renewal reminders</li>
+          </ul>
+          <button class="btn btn-primary btn-block" data-open="apply-cd">Explore CDs</button>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> RiverBank</span>
+      <span class="dot">•</span>
+      <a class="link" href="./index.html">Home</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay" data-close="true"></div>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <h3 id="modalTitle">Application</h3>
+        <button class="icon-btn" type="button" data-close="true" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" type="button" data-close="true">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

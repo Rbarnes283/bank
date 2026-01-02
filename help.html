@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RiverBank | Help Center</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%231d4ed8' d='M10 44V26l22-12 22 12v18H10z'/%3E%3Cpath fill='%2393c5fd' d='M10 44h44v8H10z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M10 44V26l22-12 22 12v18H10z"/>
+            <path fill="currentColor" opacity=".25" d="M10 44h44v8H10z"/>
+          </svg>
+        </span>
+        <span class="brand-name">RiverBank</span>
+      </a>
+
+      <nav class="nav">
+        <a href="./accounts.html">Accounts</a>
+        <a href="./cards.html">Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a href="./about.html">About</a>
+        <a class="is-current" href="./help.html">Help</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><span class="icon">☀</span></button>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="./accounts.html">Accounts</a>
+        <a href="./cards.html">Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a href="./about.html">About</a>
+        <a href="./help.html">Help</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1 class="page-title">Help Center</h1>
+        <p class="sub">Quick answers, security tips, and contact options.</p>
+      </div>
+
+      <div class="grid-2">
+        <section class="card pad" id="signin">
+          <h2 class="card-title">Sign-in help</h2>
+          <p class="sub">Online banking logins usually ask for a User ID and password. :contentReference[oaicite:7]{index=7}</p>
+
+          <details class="faq">
+            <summary>I forgot my password</summary>
+            <p>In a real bank, you’d use a secure recovery flow. In this demo, just return to the homepage and try again.</p>
+          </details>
+          <details class="faq">
+            <summary>Why “Save User ID”?</summary>
+            <p>It can prefill your user ID on the device you trust. Don’t use on shared computers.</p>
+          </details>
+        </section>
+
+        <section class="card pad" id="security">
+          <h2 class="card-title">Security tips</h2>
+          <p class="sub">Digital banking commonly includes alerts, secure access, and account controls. :contentReference[oaicite:8]{index=8}</p>
+          <ul class="bullets">
+            <li>Use a password manager and unique passwords</li>
+            <li>Turn on alerts for transfers and card activity</li>
+            <li>Lock your card if it’s misplaced</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="card pad" id="locations" style="margin-top:18px">
+        <h2 class="card-title">Locations (demo)</h2>
+        <p class="sub">Search by ZIP to simulate finding branches/ATMs.</p>
+
+        <form class="form" id="zipSearch">
+          <div class="row">
+            <label class="field">
+              <span class="label">ZIP code</span>
+              <input id="zip" type="text" inputmode="numeric" placeholder="e.g., 77002" maxlength="10" />
+            </label>
+            <button class="btn btn-primary" type="submit">Search</button>
+          </div>
+          <div class="result" id="zipResult"></div>
+        </form>
+      </section>
+
+      <section class="card pad" id="contact" style="margin-top:18px">
+        <h2 class="card-title">Contact</h2>
+        <p class="sub">Demo form—does not send email yet.</p>
+
+        <form class="form" id="contactForm">
+          <div class="row">
+            <label class="field">
+              <span class="label">Name</span>
+              <input id="cName" type="text" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span class="label">Email</span>
+              <input id="cEmail" type="email" placeholder="you@email.com" required />
+            </label>
+          </div>
+          <label class="field">
+            <span class="label">Message</span>
+            <textarea id="cMsg" rows="5" placeholder="How can we help?" required></textarea>
+          </label>
+
+          <button class="btn btn-primary btn-block" type="submit">Send message</button>
+          <p class="tiny muted" id="contactHint"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> RiverBank</span>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

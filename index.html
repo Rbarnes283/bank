@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RiverBank | Banking made simple</title>
+  <meta name="description" content="Modern banking UI demo: accounts, cards, loans, and online banking sign-in." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%231d4ed8' d='M10 44V26l22-12 22 12v18H10z'/%3E%3Cpath fill='%2393c5fd' d='M10 44h44v8H10z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Utility bar -->
+  <div class="utilitybar">
+    <div class="container utilitybar-inner">
+      <div class="utility-left">
+        <span class="dot"></span>
+        <span class="muted">Portfolio demo • Not a real bank</span>
+      </div>
+      <div class="utility-right">
+        <a href="./help.html#contact">Contact</a>
+        <a href="./help.html#locations">Locations</a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <span class="icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="RiverBank Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M10 44V26l22-12 22 12v18H10z"/>
+            <path fill="currentColor" opacity=".25" d="M10 44h44v8H10z"/>
+          </svg>
+        </span>
+        <span class="brand-name">RiverBank</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="./accounts.html">Checking</a>
+        <a href="./accounts.html#savings">Savings</a>
+        <a href="./cards.html">Credit Cards</a>
+        <a href="./loans.html">Home Loans</a>
+        <a href="./loans.html#auto">Auto Loans</a>
+        <a href="./about.html#smallbiz">Small Business</a>
+        <a href="./about.html#invest">Investing</a>
+        <a href="./about.html#students">Students</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="./help.html">Help</a>
+        <a class="btn btn-primary" href="#signin">Sign in</a>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="./accounts.html">Checking</a>
+        <a href="./accounts.html#savings">Savings</a>
+        <a href="./cards.html">Credit Cards</a>
+        <a href="./loans.html">Home Loans</a>
+        <a href="./loans.html#auto">Auto Loans</a>
+        <a href="./about.html#smallbiz">Small Business</a>
+        <a href="./about.html#invest">Investing</a>
+        <a href="./about.html#students">Students</a>
+        <div class="mobile-cta">
+          <a class="btn btn-ghost" href="./help.html">Help</a>
+          <a class="btn btn-primary" href="#signin">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Modern digital banking</p>
+          <h1>Banking that feels fast, secure, and clear.</h1>
+          <p class="lead">
+            Open accounts, manage cards, track spending, and get support—built as a clean front-end portfolio UI.
+          </p>
+
+          <div class="hero-badges">
+            <div class="pill"><span class="pill-dot"></span>Secure sign-in experience</div>
+            <div class="pill"><span class="pill-dot"></span>Simple product choices</div>
+            <div class="pill"><span class="pill-dot"></span>Mobile-first layout</div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./accounts.html">Explore accounts →</a>
+            <a class="btn btn-ghost" href="./cards.html">Compare cards</a>
+          </div>
+
+          <p class="tiny muted">
+            This page is inspired by common banking site layouts that prioritize product categories and online banking sign-in. :contentReference[oaicite:1]{index=1}
+          </p>
+        </div>
+
+        <!-- Sign-in card -->
+        <aside class="card signin" id="signin" aria-label="Online banking sign in">
+          <div class="signin-head">
+            <h2>Online Banking</h2>
+            <span class="tag">Demo</span>
+          </div>
+
+          <form id="signinForm" class="form">
+            <label class="field">
+              <span class="label">User ID</span>
+              <input type="text" id="userId" autocomplete="username" placeholder="Enter your User ID" />
+            </label>
+
+            <label class="field">
+              <span class="label">Password</span>
+              <div class="pw-wrap">
+                <input type="password" id="password" autocomplete="current-password" placeholder="Enter your password" />
+                <button type="button" class="pw-toggle" id="pwToggle" aria-label="Show password">Show</button>
+              </div>
+            </label>
+
+            <div class="row between">
+              <label class="check">
+                <input type="checkbox" id="remember" />
+                <span>Save User ID</span>
+              </label>
+              <a class="link" href="./help.html#signin">Forgot?</a>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+            <button class="btn btn-ghost btn-block" type="button" id="enrollBtn">Enroll in Online Banking</button>
+
+            <p class="tiny muted">
+              Note: This is a UI demo only—no real authentication.
+            </p>
+          </form>
+        </aside>
+      </div>
+
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- Quick actions (like “Open account”, “Find locations”, etc.) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quick actions</h2>
+          <a class="link" href="./help.html#locations">Find a location →</a>
+        </div>
+
+        <div class="grid-4">
+          <a class="mini card" href="./accounts.html">
+            <div class="mini-icon">🏦</div>
+            <div>
+              <h3>Open an account</h3>
+              <p>Checking or savings in minutes.</p>
+            </div>
+          </a>
+
+          <a class="mini card" href="./cards.html">
+            <div class="mini-icon">💳</div>
+            <div>
+              <h3>Choose a card</h3>
+              <p>Cash back, travel, or balance transfer.</p>
+            </div>
+          </a>
+
+          <a class="mini card" href="./loans.html">
+            <div class="mini-icon">🏠</div>
+            <div>
+              <h3>Explore loans</h3>
+              <p>Home, auto, and personal options.</p>
+            </div>
+          </a>
+
+          <a class="mini card" href="./help.html">
+            <div class="mini-icon">💬</div>
+            <div>
+              <h3>Get help</h3>
+              <p>FAQs, chat, and support.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular products</h2>
+          <p class="sub">Designed like a real bank homepage: clear categories and comparison cards. :contentReference[oaicite:2]{index=2}</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="product card">
+            <div class="product-top">
+              <span class="tag tag-blue">Checking</span>
+              <span class="muted tiny">Everyday banking</span>
+            </div>
+            <h3>River Checking</h3>
+            <p>Low-friction spending with budgeting tools and instant alerts.</p>
+            <ul class="bullets">
+              <li>Debit card controls</li>
+              <li>Bill pay + transfers</li>
+              <li>Real-time notifications</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="./accounts.html#checking">Learn more</a>
+          </article>
+
+          <article class="product card">
+            <div class="product-top">
+              <span class="tag tag-purple">Savings</span>
+              <span class="muted tiny">Grow your balance</span>
+            </div>
+            <h3>River Savings</h3>
+            <p>Automate saving and visualize progress toward goals.</p>
+            <ul class="bullets">
+              <li>Goal buckets</li>
+              <li>Round-up transfers</li>
+              <li>Smart insights</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="./accounts.html#savings">Learn more</a>
+          </article>
+
+          <article class="product card">
+            <div class="product-top">
+              <span class="tag tag-gold">Credit Cards</span>
+              <span class="muted tiny">Rewards + flexibility</span>
+            </div>
+            <h3>River Rewards Card</h3>
+            <p>Pick a rewards style that matches your lifestyle.</p>
+            <ul class="bullets">
+              <li>Cash back or travel points</li>
+              <li>Card lock/unlock</li>
+              <li>Spending categories</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="./cards.html">Compare cards</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security / digital banking -->
+    <section class="section">
+      <div class="container">
+        <div class="cta card">
+          <div>
+            <h2>Digital tools that keep you in control</h2>
+            <p class="sub">
+              Secure access, alerts, transfers, and bill pay are core online/mobile banking expectations. :contentReference[oaicite:3]{index=3}
+            </p>
+          </div>
+          <a class="btn btn-primary" href="./help.html#security">See security tips →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path fill="currentColor" d="M10 44V26l22-12 22 12v18H10z"/>
+              <path fill="currentColor" opacity=".25" d="M10 44h44v8H10z"/>
+            </svg>
+          </span>
+          <span class="brand-name">RiverBank</span>
+        </div>
+        <p class="tiny muted">Portfolio banking UI demo. Not affiliated with any real bank.</p>
+      </div>
+
+      <div>
+        <h4>Banking</h4>
+        <a href="./accounts.html">Checking</a>
+        <a href="./accounts.html#savings">Savings</a>
+        <a href="./cards.html">Credit Cards</a>
+      </div>
+
+      <div>
+        <h4>Lending</h4>
+        <a href="./loans.html">Home Loans</a>
+        <a href="./loans.html#auto">Auto Loans</a>
+        <a href="./loans.html#personal">Personal Loans</a>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <a href="./help.html">Help Center</a>
+        <a href="./help.html#contact">Contact</a>
+        <a href="./help.html#locations">Locations</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> RiverBank</span>
+      <span class="dot">•</span>
+      <span class="muted">HTML/CSS/JS</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay" data-close="true"></div>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <h3 id="modalTitle">Notice</h3>
+        <button class="icon-btn" type="button" data-close="true" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" type="button" data-close="true">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RiverBank | About</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%231d4ed8' d='M10 44V26l22-12 22 12v18H10z'/%3E%3Cpath fill='%2393c5fd' d='M10 44h44v8H10z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M10 44V26l22-12 22 12v18H10z"/>
+            <path fill="currentColor" opacity=".25" d="M10 44h44v8H10z"/>
+          </svg>
+        </span>
+        <span class="brand-name">RiverBank</span>
+      </a>
+
+      <nav class="nav">
+        <a href="./accounts.html">Accounts</a>
+        <a href="./cards.html">Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a class="is-current" href="./about.html">About</a>
+        <a href="./help.html">Help</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><span class="icon">☀</span></button>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="./accounts.html">Accounts</a>
+        <a href="./cards.html">Cards</a>
+        <a href="./loans.html">Loans</a>
+        <a href="./about.html">About</a>
+        <a href="./help.html">Help</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1 class="page-title">About RiverBank</h1>
+        <p class="sub">A clean banking UI you can publish on GitHub.</p>
+      </div>
+
+      <div class="grid-2">
+        <section class="card pad">
+          <h2 class="card-title">What this is</h2>
+          <p class="sub">
+            A front-end portfolio project inspired by common bank site patterns: strong navigation by product category,
+            clear CTAs, and an online banking sign-in entry point. :contentReference[oaicite:5]{index=5}
+          </p>
+          <ul class="bullets">
+            <li>Responsive layout</li>
+            <li>Theme toggle</li>
+            <li>Interactive card comparison</li>
+            <li>Demo sign-in modal</li>
+          </ul>
+        </section>
+
+        <section class="card pad">
+          <h2 class="card-title" id="smallbiz">Small business</h2>
+          <p>Business customers typically want digital tools, specialists, and rewards options. :contentReference[oaicite:6]{index=6}</p>
+
+          <h2 class="card-title" id="invest" style="margin-top:16px">Investing</h2>
+          <p>Investing can live beside banking in a unified digital experience (demo).</p>
+
+          <h2 class="card-title" id="students" style="margin-top:16px">Students</h2>
+          <p>Student banking focuses on simplicity, budgeting, and easy onboarding.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> RiverBank</span>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
